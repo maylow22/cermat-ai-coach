@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cermat-ai-coach",
+  "version": "0.1.0",
+  "description": "Adaptive Czech entrance exam coach using TAU, learning history and parent reports.",
+  "repository": "https://github.com/maylow22/cermat-ai-coach",
+  "license": "MIT",
+  "keywords": [
+    "education",
+    "cermat",
+    "jpz"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cermat AI Coach",
+        "shortDescription": "Příprava na přijímačky s TAU",
+        "defaultPrompt": [
+          "Start – začni přípravu na přijímačky.",
+          "Ukaž můj studijní progres."
+        ]
+      }
+    }
+  }
+}

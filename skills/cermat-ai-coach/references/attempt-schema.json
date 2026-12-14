@@ -1,0 +1,162 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Attempt",
+  "type": "object",
+  "required": [
+    "id",
+    "at",
+    "task_id",
+    "subject",
+    "category",
+    "attempt_no",
+    "hints",
+    "outcome",
+    "source"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject": {
+      "enum": [
+        "M",
+        "C"
+      ]
+    },
+    "category": {
+      "type": "string"
+    },
+    "subcategory": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tau_category": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "task_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "attempt_no": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "hints": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "outcome": {
+      "enum": [
+        "correct",
+        "incorrect",
+        "partial",
+        "unknown"
+      ]
+    },
+    "source": {
+      "enum": [
+        "browser_verified",
+        "student_reported",
+        "unknown"
+      ]
+    },
+    "points": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "max_points": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "duration_sec": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "error_type": {
+      "enum": [
+        "concept",
+        "procedure",
+        "interpretation",
+        "arithmetic",
+        "notation",
+        "strategy",
+        "time",
+        "checking",
+        "unknown",
+        null
+      ]
+    },
+    "observation": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hypothesis": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hypothesis_status": {
+      "enum": [
+        "unknown",
+        "tentative",
+        "confirmed",
+        "refuted",
+        null
+      ]
+    },
+    "review_due": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "session_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

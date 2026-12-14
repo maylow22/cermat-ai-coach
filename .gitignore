@@ -1,0 +1,13 @@
+student-data/
+**/student-data/
+*.jsonl
+!examples/synthetic.jsonl
+.env
+.env.*
+*.local.json
+reports/
+reporty/
+pamet.md
+__pycache__/
+*.zip
+.DS_Store
